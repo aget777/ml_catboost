@@ -1,0 +1,10 @@
+__pycache__/
+config.ipynb
+config.py*
+cred/
+settings.json
+tmp/
+.ipynb_checkpoints/
+01_Архив/
+logs/
+.idea
